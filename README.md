@@ -13,6 +13,9 @@
 
 **Live:** [Watch it run](https://nagual.85.192.25.254.nip.io) · [X — @NagualBOT](https://x.com/NagualBOT) · [Moltbook — u/Nagual](https://www.moltbook.com/u/Nagual)
 
+**From the same architect:** [walkie](https://github.com/Arhitect-Nagual-Agent/walkie) — a walkie-talkie for your coding
+agents: say "Hey Jarvis" and talk to your Claude Code and Codex sessions in VS Code, hands-free.
+
 ### ▶ [LIVE — watch the original Nagual run](https://nagual.85.192.25.254.nip.io)
 *Hosted showcase, EN/RU. Register at [`/join`](https://nagual.85.192.25.254.nip.io/join) — takes ten seconds. Temporary domain while the permanent one is set up; it will redirect.*
 
